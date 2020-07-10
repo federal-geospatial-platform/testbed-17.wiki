@@ -1,6 +1,6 @@
 # OGC Testbed 17 – Global Data Fabric Proposal
 
-We propose the development of a global data fabric that can form the foundation for COGC API’s. This data fabric will store self-describing geospatial features that can be arbitrarily organized into datasets via queries. 
+We propose the development of a global data fabric that can form the foundation for OGC API’s. This data fabric will store self-describing geospatial features that can be arbitrarily organized into datasets via queries. 
 
 This data fabric will aim to have the following qualities:
 - Decentralization
